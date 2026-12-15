@@ -92,15 +92,15 @@
 
 - Gdzie fizycznie stoją serwery Mikrusa?
     
-    Wszystkie serwery Mikrusa stoją fizycznie w serwerowni Hetznera w Finlandii (Helsinki).
+    W dwóch lokalizacjach — wybierasz przy zamówieniu. W Polsce: polskie datacenter, polski adres IP, dane fizycznie w Polsce. W Finlandii: serwerownia Hetznera w Helsinkach, fiński adres IP. Mikrus 1.0 i darmowy FROG są tylko w Finlandii.
     
 - Jakie są parametry głównych serwerów, na których stoją VPSy?
     
-    Obecnie Mikrusy stoją na serwerach dedykowanych z oferty Hetznera wyposażonych w 128GB lub 256GB RAM i dyski SSD NVMe (procesory Intel Core i7, AMD Ryzen, a w przypadku Mikrusów 4.x - AMD EPYC).
+    Serwery w Finlandii stoją na dedykach Hetznera z 128 GB lub 256 GB RAM i dyskami SSD NVMe (procesory Intel Core i7, AMD Ryzen, a w przypadku Mikrusów 4.x — AMD EPYC). Plany w Polsce mają te same parametry RAM i dysku.
     
 - Na jakim łączu stoją serwery?
     
-    Serwery Mikrusa posiadają łącze 1Gbps, współdzielone między użytkowników konkretnego serwera dedykowanego. Twój VPS wychodzi do sieci z fińskiego adresu IP.
+    Serwery posiadają łącze 1 Gbps, współdzielone między użytkowników konkretnego serwera dedykowanego. VPS w Finlandii wychodzi do sieci z fińskiego adresu IP, a VPS w Polsce z polskiego.
 
 - Czy adresy IPv4 serwerów są stałe?
 
