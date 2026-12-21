@@ -1,11 +1,12 @@
 # Cytrus
 
-Cytrus jest usługą współdzielonego serwera WWW (jest to Nginx), dzięki któremu bez konieczności instalacji serwera WWW jesteś w stanie hostować strony internetowe.
+Cytrus jest opcjonalną, **dodatkowo płatną** usługą współdzielonego serwera WWW (jest to Nginx), dzięki któremu bez konieczności instalacji serwera WWW jesteś w stanie hostować strony internetowe. Dostępny jest w wariancie rocznym (30zł/rok) lub dożywotnim (87zł lifetime), a przed zakupem możesz go przetestować przez 7 dni za darmo.
 
 Usługa ta natywnie wspiera strony statyczne oraz te tworzone w języku PHP (np. Wordpress).
 
 > 💡 Jeśli chcesz dodać własną DOMENĘ do Cytrusa, musisz wycelować jej wpis “A” w IP:
-> **135.181.95.85**
+> - **135.181.95.85** - dla serwerów w Finlandii
+> - **83.168.122.221** - dla serwerów w Polsce
 
 > 💡 Jeśli chcesz dodać własną SUBDOMENĘ do Cytrusa, musisz wycelować jej wpis “CNAME” w:
 > **backend.strony.me**

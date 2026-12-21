@@ -20,12 +20,12 @@
     
 - Czy mogę zmienić plan (np. z 2.1 na 3.5)?
     
-    Tak. Migracje między wersjami 2.1, 3.0 i 3.5 są zazwyczaj automatyczne i wykonywane 'w miejscu', bez przestoju serwera - opcję znajdziesz w panelu (menu **Mój VPS** → **Upgrade serwera**). Upgrade z wersji 1.0 wymaga przeniesienia VPS-a na inny, mocniejszy serwer dedykowany, co wiąże się z krótkim przestojem. Podobnie jest z migracją na wersje 4.x - wymaga ona interwencji administratora. W takich przypadkach zgłoś prośbę przez system ticketów w panelu lub na “pomoc@mikr.us”.
+    Tak. Upgrade na wyższe wersje (2.1, 3.0, 3.5, 4.1, 4.2) wykonasz automatycznie z poziomu panelu (menu **Mój VPS** → **Upgrade serwera**). Migracje między wersjami 2.1, 3.0 i 3.5 są zazwyczaj wykonywane 'w miejscu', bez przestoju serwera. Upgrade z wersji 1.0 (lub na wyższą serię wymagającą innego dedyka) wiąże się z przeniesieniem VPS-a na mocniejszy serwer dedykowany i krótkim przestojem. Natomiast **downgrade** (przejście na niższą wersję) wymaga interwencji administratora - w takim przypadku zgłoś prośbę przez system ticketów w panelu lub na “pomoc@mikr.us”.
     Koszty migracji wynoszą tyle, co zakup serwera docelowego, a pozostałe dni abonamentu są przelewane na nowy serwer (z zachowaniem proporcji wartości serwera).
     
 - Jak poradzę sobie bez adresu IPv4?
     
-    Otrzymasz na start 2 przekierowane porty TCP/UDP na IPv4 + jeden do połączenia przez SSH. W panelu możesz za darmo dobrać kolejne 5 portów TCP (na Mikrusie 3.5 - 10, a z Mikrusem PRO - 35), więc standardowo możesz mieć łącznie do 7 portów usługowych. [Więcej o portach](../udostepnione_porty). Posiadasz także adres IPv6, na którym możesz postawić tyle usług, ile zechcesz. [Przeczytaj także koniecznie ten artykuł](../o_co_chodzi_z_ipv6).
+    Otrzymasz na start 2 przekierowane porty TCP/UDP na IPv4 + jeden do połączenia przez SSH. W panelu możesz za darmo dobrać kolejne 5 portów TCP (na Mikrusie 3.5 i 4.x - 10, a z Mikrusem PRO - 35), więc standardowo możesz mieć łącznie do 7 portów usługowych. [Więcej o portach](../udostepnione_porty). Posiadasz także adres IPv6, na którym możesz postawić tyle usług, ile zechcesz. [Przeczytaj także koniecznie ten artykuł](../o_co_chodzi_z_ipv6).
     
 - Czy do serwera otrzymam jakiś panel sterowania?
     
@@ -100,7 +100,7 @@
     
 - Na jakim łączu stoją serwery?
     
-    Serwery posiadają łącze 1 Gbps, współdzielone między użytkowników konkretnego serwera dedykowanego. VPS w Finlandii wychodzi do sieci z fińskiego adresu IP, a VPS w Polsce z polskiego.
+    Serwery w Finlandii posiadają łącze 1 Gbps, a w Polsce 2 Gbps - współdzielone między użytkowników konkretnego serwera dedykowanego. VPS w Finlandii wychodzi do sieci z fińskiego adresu IP, a VPS w Polsce z polskiego.
 
 - Czy adresy IPv4 serwerów są stałe?
 

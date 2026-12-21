@@ -15,7 +15,7 @@ Pierwszy z portów używany jest do logowania przez SSH, więc raczej nie wykorz
 Jeśli liczba portów okaże się dla Ciebie niewystarczająca, to w panelu użytkownika (menu **Sieć i domeny** → **[Porty TCP IPv4](https://mikr.us/panel/?a=ports)**) możesz wyklikać sobie za darmo dodatkowe porty:
 
 - **5 dodatkowych portów** - standardowo
-- **10 dodatkowych portów** - na Mikrusie 3.5
+- **10 dodatkowych portów** - na Mikrusie 3.5 i 4.x
 - **35 dodatkowych portów** - z aktywnym [Mikrusem PRO](https://mikr.us/panel/?a=pro)
 
 Nowy port zaczyna działać po około 2-3 minutach. Niepotrzebne porty możesz w każdej chwili usunąć z tej samej zakładki (portów domyślnych nie da się usunąć).

@@ -30,11 +30,6 @@ Na wstępie potrzebujesz znać swój adres IPv6. Jest on przeważnie wyświetlan
 ip -6 a s
 ```
 
-lub
-```bash
-ifconfig
-```
-
 > 🔥 Prawdopodobnie zobaczysz tam dwa adresy IPv6.
 > **Musisz użyć tego, który NIE zaczyna się od fe80.**
 
@@ -59,7 +54,7 @@ Następnie musisz wykonać następujące kroki:
 - sprawdź, czy Twój serwer WWW nasłuchuje na porcie 80 na adresacji IPv6 (nie IPv4!).
 Pomoże Ci w tym polecenie:
 ```bash
-netstat -plnt
+ss -tlnp | grep ':80 '
 ```
 - upewnij się, że w zakładce "DNS" nie masz dodanych żadnych wpisów typu "A" dla głównej domeny (czasami same się dodają przy imporcie domeny)
 - sprawdź, czy przy rekordach AAAA są widoczne żółte chmurki

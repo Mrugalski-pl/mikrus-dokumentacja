@@ -22,7 +22,7 @@ Pliki swojej strony wrzuć do katalogu **/var/www/html**
 Aby przetestować działanie PHP, wpisz poniższe polecenie, a następnie odwołaj się do pliku test.php przez przeglądarkę.
 
 ```bash
-echo "<?php phpinfo(); " >**/var/www/html/**test.php
+echo "<?php phpinfo();" > /var/www/html/test.php
 ```
 
 To w zasadzie wszystko - teraz wypadałoby tylko [podpiąć własną domenę przez Cloudflare](../podpiecie_domeny_przez_cloudflare), [wyklikać sobie darmową w panelu](https://mikr.us/panel/?a=domain) lub [szybko uzyskać ją z VPS-a](../szybka_subdomena).

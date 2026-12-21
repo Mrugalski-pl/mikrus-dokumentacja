@@ -4,7 +4,7 @@ layout = "single"
 
 # Mikrus Frog
 
-Serwery ‘Frog’ to VPS-y z darmowej oferty Mikrusa (<https://frog.mikr.us/>). To małe (malutkie!) serwery przeznaczone do nauki administracji serwerami, hostingu prostych aplikacji (np. checki, crony) i hostowania niewielkich stron WWW.
+Serwery ‘Frog’ to VPS-y z darmowej oferty Mikrusa (<https://frogvps.dev/>). To małe (malutkie!) serwery przeznaczone do nauki administracji serwerami, hostingu prostych aplikacji (np. checki, crony) i hostowania niewielkich stron WWW.
 
 Usługa przeznaczona jest dla użytkowników z **Polski** 🇵🇱.
 
@@ -14,7 +14,7 @@ Możesz posiadać **JEDEN** taki serwer. Potrzebujesz więcej? Od tego jest [ofe
 
 ## Aktywacja serwera
 
-Serwer aktywujesz na stronie <https://frog.mikr.us/>.
+Serwer aktywujesz na stronie <https://frogvps.dev/>.
 
 Do aktywacji serwera konieczne jest wykonanie “opłaty aktywacyjnej”. Nie jest to opłata abonamentowa (bo nie posiadasz żadnego abonamentu), a jedynie **jednorazowy** przelew weryfikujący Twoją tożsamość.
 
@@ -87,7 +87,7 @@ Każdy użytkownik otrzymuje dostęp do współdzielonej bazy danych MySQL (umow
 
 **/root/mysql.txt**
 
-> 💡 Panel PHP My Admin dla froga dostępny jest tutaj => https://frog01.mikr.us/pma/
+> 💡 Panel PHP My Admin dla froga dostępny jest tutaj => https://frog01.frogvps.dev/pma/
 > 🛑 Uwaga: hasło dostępowe zmienia się po każdej reinstalacji serwera, ale reinstalacja serwera NIE usuwa danych w bazie.
 
 
@@ -97,7 +97,7 @@ Jeśli nie posiadasz własnej domeny/subdomeny, to do testów aplikacji webowych
 
 - **serwer-numer_portu.wykr.es**
 
-Jeśli więc Twój serwer VPS jest na maszynie **frog01**, a aplikacja webowa słucha na porcie **20100**, to adres Twojej domeny to:
+Jeśli więc Twój serwer VPS jest na maszynie **frog01** (`frog01.frogvps.dev`), a aplikacja webowa słucha na porcie **20100**, to adres Twojej domeny to:
 
 - **frog01-20100.wykr.es**
 
@@ -108,9 +108,9 @@ Jeśli więc Twój serwer VPS jest na maszynie **frog01**, a aplikacja webowa s�
 Portem jest jeden z tych 3, które widzisz po zalogowaniu się na swój serwer: “Udostępniliśmy Ci trzy porty na adresacji IPv4 (TCP/UDP)”. Np. dla serwera o ID “123”, będą to:
 
 ```bash
-http://frog01.mikr.us:20123/ => 192.168.1.100:20123
-http://frog01.mikr.us:30123/ => 192.168.1.100:30123
-http://frog01.mikr.us:40123/ => 192.168.1.100:40123
+http://frog01.frogvps.dev:20123/ => 192.168.1.123:20123
+http://frog01.frogvps.dev:30123/ => 192.168.1.123:30123
+http://frog01.frogvps.dev:40123/ => 192.168.1.123:40123
 ```
 
 > 📢 Nie zadziała tu jednak żaden z domyślnych portów usług, które działają na Twoim VPS, np. 80.

@@ -79,25 +79,38 @@ Jako serwery IMAP, POP3, SMTP itp. podajesz po prostu [outsider.mikr.us](http://
 
 ## Jak wysyłać maile z Mikrusa przez Outsidera?
 
-Zainstaluj aplikację **SSMTP** i **mailtools**
+Zainstaluj aplikację **msmtp** wraz z **mailutils** (stare `ssmtp` nie jest już dostępne w nowszych wersjach Ubuntu/Debiana):
 
 ```bash
-apt install ssmtp mailutils
+apt update && apt install msmtp msmtp-mta mailutils
 ```
 
-Następnie w pliku **`/etc/ssmtp/ssmtp.conf`** dodaj odpowiednią konfigurację (wstaw tam oczywiście swoje dane):
+Następnie utwórz plik **`/etc/msmtprc`** z poniższą konfiguracją (wstaw oczywiście swoje dane):
+
+```ini
+defaults
+auth           on
+tls            on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+logfile        /var/log/msmtp.log
+
+account        outsider
+host           outsider.mikr.us
+port           587
+from           user@twoja-domena.pl
+user           user@twoja-domena.pl
+password       xxxxxxxxx
+
+account default : outsider
+```
+
+Zabezpiecz uprawnienia do pliku z hasłem:
 
 ```bash
-root=user@twoja-domena.pl
-mailhub=smtp.**x999**.mikr.dev:587
-rewriteDomain=twoja-domena.pl
-hostname=dowolna-domena (i tak będzie nadpisana)
-FromLineOverride=NO
-AuthUser=user@twoja-domena.pl
-AuthPass=xxxxxxxxx
+chmod 600 /etc/msmtprc
 ```
 
-Sprawdź, czy wysyłanie wiadomości działa z Mikrusa
+Sprawdź, czy wysyłanie wiadomości działa z Mikrusa:
 
 ```bash
 echo 'treść wiadomości' | mail -s "to jest temat" user@domena.pl

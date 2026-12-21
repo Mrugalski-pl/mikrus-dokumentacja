@@ -93,11 +93,17 @@ Jeśli nie posiadasz własnej domeny, to także nie jest problemem. **Mikrus ofe
 
 ### Dwa dodatkowe porty to mało!
 
-W panelu zupełnie bezpłatnie możesz wyklikać sobie dodatkowe 5 portów TCP. Oznacza to, że w praktyce możesz nasłuchiwać na aż 7 portach.
+W panelu zupełnie bezpłatnie możesz wyklikać sobie dodatkowe porty TCP:
 
-Nasze statystyki pokazują, że przeciętny użytkownik Mikrusa zużywa jeden dodatkowy port. Kilkadziesiąt procent użytkowników wykorzystuje dwa podstawowe porty, a liczbę użytkowników wykorzystujących wszystkie 7 dostępnych portów można zliczyć na palcach obu rąk.
+- **5 dodatkowych portów** - standardowo (łącznie 7 portów usługowych)
+- **10 dodatkowych portów** - na Mikrusie 3.5 i 4.x
+- **35 dodatkowych portów** - z aktywnym [Mikrusem PRO](https://mikr.us/panel/?a=pro)
 
-Może Ci się wydawać, że 7 portów to nadal mało, bo przecież Ty chcesz postawić na serwerze np. 20 kontenerów Dockera. Śmiało stawiaj! Zastanów się tylko, czy wszystkie 20 potrzebuje dostępu ze świata? Przeważnie konfiguracja takiej infrastruktury wygląda tak, że jeden z kontenerów wystawia usługę na świat, a pozostałe z nich komunikują się tylko między sobą. Oznacza to, że najprawdopodobniej Twoja infrastruktura zbudowana z 20 kontenerów będzie zużywać 1-2 porty TCP.
+Szczegóły znajdziesz w artykule [Udostępnione porty](../udostepnione_porty).
+
+Nasze statystyki pokazują, że przeciętny użytkownik Mikrusa zużywa jeden dodatkowy port, a kilkadziesiąt procent użytkowników w ogóle nie wykracza poza dwa podstawowe porty.
+
+Może Ci się wydawać, że kilka portów to nadal mało, bo przecież Ty chcesz postawić na serwerze np. 20 kontenerów Dockera. Śmiało stawiaj! Zastanów się tylko, czy wszystkie 20 potrzebuje dostępu ze świata? Przeważnie konfiguracja takiej infrastruktury wygląda tak, że jeden z kontenerów wystawia usługę na świat, a pozostałe z nich komunikują się tylko między sobą. Oznacza to, że najprawdopodobniej Twoja infrastruktura zbudowana z 20 kontenerów będzie zużywać 1-2 porty TCP.
 
 Nie limitujemy, ile portów zużyjesz na adresacji prywatnej oraz ile wykorzystasz na adresacji IPv6. Oznacza to, że na Mikrusie możesz postawić nieograniczoną liczbę usług. Realnym limitem jest jedynie ilość pamięci RAM, bo Twoje usługi muszą się jednak zmieścić w pamięci serwera.
 
