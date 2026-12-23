@@ -66,7 +66,3 @@ Jeśli powyższe materiały nie okazały się wystarczająco pomocne, zawsze mo�
 - [**Serwer na Discord**](https://mikr.us/discord)
 
 > 💡 Chcesz zaproponować jakieś zmiany? A może chcesz napisać dodatkowy poradnik? Ta dokumentacja [jest dostępna na GitHub](https://github.com/Mrugalski-pl/mikrus-dokumentacja)!
-
-Potrzebujesz więcej wiedzy? 👇 
-
-[Biblioteka Mikrusa](biblioteka_mikrusa)

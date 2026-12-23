@@ -8,7 +8,7 @@ Jeśli masz dynamiczne IP, to wiesz, że nie możesz polegać na adresie IP. Wte
 
 Rozwiązanie jest proste: to Twój serwer czeka na nawiązanie połączenia z konkretnym portem, a Twój domowy komputer (ze zmiennym IP) łączy się do Mikrusa (który ma stałe IP).
 
-Jest wiele opcji tunelowania SSH, możesz o nich poczytać w artykule podlinkowanym w [Bibliotece wiedzy](../biblioteka_mikrusa), tutaj omówię tylko jedną z nich; **Remote port forwarding.**
+Jest wiele opcji tunelowania SSH, tutaj omówię tylko jedną z nich: **Remote port forwarding.**
 
 Wyszczególnijmy trzech “aktorów”:
 
