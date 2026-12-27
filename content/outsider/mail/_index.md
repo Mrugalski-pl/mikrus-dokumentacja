@@ -34,6 +34,8 @@ Google pomoże nam w wyjaśnieniu czym jest DMARC [artykuł](https://support.goo
 
 Aby skonfigurować DMARC w najmniej restrykcyjnej wersji, dodajemy rekord TXT o nazwie `_dmarc` oraz wartością `v=DMARC1; p=none; fo=1; rua=mailto:{{TWÓJ_EMAIL}}`
 
+Zanim wyślesz testowego maila, możesz sprawdzić, czy rekord jest już widoczny w DNS, np. w darmowym [DMARC Checker](https://quorumproof.com/tools/dmarc-checker/) (strona po angielsku, bez zakładania konta).
+
 Teraz możemy sprawdzić konfigurację, która powinna świecić się na zielono jak testy w naszych aplikacjach:
 
 ![Przykładowy_raport_dmarc.png](mail_s3.png)
