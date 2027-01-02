@@ -1,6 +1,6 @@
 # NGINX - publikacja prostej strony na serwerze
 
-> 💡 Autorem poradnika jest **[Ozelot](https://ozelot.ovh)**.
+> 💡 Autorem poradnika jest **[Ozelot](https://ozelot.fyi)**.
 
 W tym poradniku pokażę ci jak opublikować na serwerze swoją pierwszą stronę przy użyciu **Nginx**. Zajmiemy się tutaj statyczną stroną. Jeżeli szukasz informacji o reverse proxy [znajdziesz je tutaj](/reverse_proxy_na_nginx/), natomiast informacje o instalacji i konfiguracji PHP [znajdziesz tutaj](/nginx_php_mysql).
 
